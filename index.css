@@ -1,0 +1,48 @@
+@import url('https://fonts.cdnfonts.com/css/florako-personal-use'); 
+                
+
+body{
+    background-color: rgb(79, 65, 159);
+    font-family: 'Florako Personal Use', sans-serif;      
+    align-items: center;    
+    display: flex;
+    flex-direction: column;  
+    justify-content: center;
+}
+
+h1 {
+    font-size: 45px;
+}
+
+p{
+    font-size: 35px;
+}
+
+button {
+    font-size: 20px;
+    color: rgb(79, 65, 159);
+    background-color: aquamarine;
+    border: slateblue;
+    border-radius: 12px;
+    padding: 12px 28px;
+    box-shadow: 0 4px 0 rgb(40, 30, 100);
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
