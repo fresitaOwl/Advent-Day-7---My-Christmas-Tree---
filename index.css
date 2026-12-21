@@ -12,16 +12,18 @@ body{
 
 h1 {
     font-size: 45px;
+    margin-bottom: 0%;
 }
 
 p{
-    font-size: 35px;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 button {
     font-size: 20px;
-    color: rgb(79, 65, 159);
-    background-color: aquamarine;
+    color: rgb(0, 0, 0);
+    background-color: rgb(78, 124, 224);
     border: slateblue;
     border-radius: 12px;
     padding: 12px 28px;
@@ -33,9 +35,15 @@ button {
     color: inherit;
 }
 
+#tree {
+    position: relative;
+    width: fit-content;
+    margin-bottom: 0%;
+}
+
 .gift {
     position: absolute;
-    width: 10%;
+    width: 150px;
     transform: translate(-50%, -50%);
 }
  
@@ -43,6 +51,60 @@ button {
     transform: translate(-50%, -50%) scale(1.2);
 }
  
-#tree.placing .gift {
-    pointer-events: none;
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-radius: 12px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+    border-radius: 30px;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: rgb(83, 0, 128);
+    background: rgb(79, 65, 159);;
+}
+
+dialog {
+    max-width: 440px;
+    padding: 28px;
+    border: none;
+    border-radius: 24px;
+    background: #513f92;
+    border: solid;
+}
+
+dialog p { 
+    font-size: 20px; 
+}
+
+.note { 
+    font-size: 14px; 
+}
+
+dialog label { 
+    display: block; margin-top: 12px; 
+}
+
+dialog input[type="text"], dialog textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 12px;
+    background: #352475;
+    border: 2px solid slateblue;
 }

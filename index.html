@@ -11,17 +11,17 @@
 <body>
 
     <h1>GIVE ME GIFTS PLS!</h1>
-    <p id="count">0 messages!</p>
+    <p id="count"> Messages: 0 </p>
 
     <div id="tree">
         <img id="treeImage" src="tree.png" alt="Christmas tree">
     </div>
 
     <div class="buttons">
-        <button id="hangButton">Leave me a gift!</button>
-        <button id="cancelButton" class="outline" hidden>Cancel :[</button>
+        <button id="GiveME">Leave a gift!</button>
+        <button id="NOgift" class="outline" hidden>Cancel :[</button>
     </div>
-    <p id="hint" hidden>Tap this beautiful tree where you want your message to be placed</p>
+    <p id="instruction" hidden>Tap this beautiful tree where you want your message to be placed</p>
 
     <dialog id="writeBox">
         <form id="form">
@@ -34,16 +34,16 @@
                 <label><input type="radio" name="gift" value="boot.PNG"><img src="boot.PNG" alt="Gift 3"></label>
             </div>
 
-            <label for="nameInput">your name</label>
+            <label for="nameInput"> From: </label>
             <input id="nameInput" type="text" maxlength="30" required>
 
-            <label for="messageInput">your message</label>
+            <label for="messageInput"> Message: </label>
             <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
 
             <p class="note">Everyone can read your messages if they want to, so be wise with your words :]</p>
 
-            <button type="submit">hang gift on tree :D</button>
-            <button type="button" id="formCancel" class="outline">cancel</button>
+            <button type="submit"> Hang gift on tree :] </button>
+            <button type="button" id="formCancel" class="outline"> Cancel :C</button>
         </form>
     </dialog>
 
