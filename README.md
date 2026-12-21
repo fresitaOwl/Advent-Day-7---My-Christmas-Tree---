@@ -1,2 +1,7 @@
-# Advent Day 7 - My Christmas Tree :]
+# Advent Day 7 - My Christmas Tree C:
+
+Hi! So this is my Christmas Tree, it's main purpose is for anyone to leave me a small meaningfull (or not) message.
+
+The main idea of the design was to do a frog tree (yiu can see them everywhere) however i had to add a background since I forgot that for the frogs to do the tree obvious I had to do them in the same color, some may hate it, some may not, but I liked how it ended looking like.
+The gifts are simple christmas designs but I likes the weird mix. Also added the special Santa on the corner. Hope you llike it.
 
