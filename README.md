@@ -5,3 +5,4 @@ Hi! So this is my Christmas Tree, it's main purpose is for anyone to leave me a 
 The main idea of the design was to do a frog tree (yiu can see them everywhere) however i had to add a background since I forgot that for the frogs to do the tree obvious I had to do them in the same color, some may hate it, some may not, but I liked how it ended looking like.
 The gifts are simple christmas designs but I likes the weird mix. Also added the special Santa on the corner. Hope you llike it.
 
+To use it just go to the bottom below the tree and it will tell you where to put your name, message and which kind of wrapping you want to use.
