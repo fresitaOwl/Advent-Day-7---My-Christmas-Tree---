@@ -6,3 +6,5 @@ The main idea of the design was to do a frog tree (yiu can see them everywhere) 
 The gifts are simple christmas designs but I likes the weird mix. Also added the special Santa on the corner. Hope you llike it.
 
 To use it just go to the bottom below the tree and it will tell you where to put your name, message and which kind of wrapping you want to use.
+
+<img width="505" height="646" alt="Captura de pantalla 2026-12-21 173100" src="https://github.com/user-attachments/assets/0cdcb674-6c8c-48de-94fc-f0e784011a61" />
